@@ -4,7 +4,6 @@
 
 **Software Engineering Student · Developer · Technology Enthusiast**
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/__adhii____10)
 [![Profile Views](https://komarev.com/ghpvc/?username=adithyakgowda10&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)](https://github.com/adithyakgowda10)
 
 </div>
@@ -52,8 +51,3 @@ Software engineering student focused on building reliable applications, strength
 
 </div>
 
-## Connect
-
-I’m always interested in learning from other developers and exploring opportunities to grow.
-
-[![Instagram](https://img.shields.io/badge/Follow%20on%20Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/__adhii____10)
